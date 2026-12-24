@@ -1,0 +1,56 @@
+[package]
+name = "zeroenclave-core"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+publish = false
+
+[features]
+# Exposes key bytes and fixed-input constructors for vector generation. Never enable in release builds.
+test-vectors = []
+
+[dependencies]
+aes-gcm = { version = "0.10.3", default-features = false, features = ["aes", "alloc", "zeroize"] }
+# Only to enable zeroize-on-drop of the AES key schedule and the GHASH key (crypto §11).
+aes = { version = "0.8.4", default-features = false, features = ["zeroize"] }
+argon2 = { version = "0.5.3", default-features = false, features = ["alloc", "zeroize"] }
+getrandom = "0.3.4"
+ghash = { version = "0.5.1", default-features = false, features = ["zeroize"] }
+hmac = "0.12.1"
+hkdf = "0.12.4"
+minicbor = { version = "2.3.1", features = ["alloc", "derive"] }
+# Keep the portable POLYVAL backend: the ARMv8 one (`--cfg polyval_armv8`) does not zeroize.
+polyval = { version = "0.6.2", default-features = false, features = ["zeroize"] }
+sha2 = "0.10.9"
+subtle = "2.6.1"
+thiserror = "2.0.17"
+unicode-normalization = "0.1.24"
+zeroize = { version = "1.8.2", features = ["derive"] }
+zxcvbn = { version = "3.1.1", default-features = false }
+# HPKE (RFC 9180) for intruder photos (crypto §12): X25519, HKDF-SHA256, AES-256-GCM.
+hpke = { version = "0.15.1", default-features = false, features = ["x25519", "aes", "alloc", "getrandom"] }
+# Enclave Link Server (crypto §6.9): slots and the sealed link key, proof of the link key, tunnel.
+chacha20poly1305 = { version = "0.11.0", default-features = false, features = ["alloc", "zeroize"] }
+# Not used directly: hpke pulls this second aes-gcm in for the intruder photo. Named here only to
+# switch on its zeroize feature, so that AES key is wiped too (security review 2026-12-21, M1).
+aes-gcm-hpke = { package = "aes-gcm", version = "0.11.1", default-features = false, features = ["aes", "zeroize"] }
+# ML-KEM-1024 of the tunnel: formally verified C and assembly (mlkem-native in AWS-LC).
+aws-lc-rs = { version = "1.19.0", default-features = false, features = ["aws-lc-sys"] }
+
+# Set in .cargo/config.toml.
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(aes_armv8)"] }
+
+[dev-dependencies]
+hex = "0.4.3"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+tempfile = "3.27.0"
+
+[[example]]
+name = "gen_vectors"
+required-features = ["test-vectors"]
+
+[[test]]
+name = "vectors"
+required-features = ["test-vectors"]

@@ -1,0 +1,4 @@
+# AES with the instructions of the chip. Only the `aes` crate reads this; it wipes its round keys on
+# this path too (core/tests/aes.rs). POLYVAL stays in software, see core/Cargo.toml.
+[target.'cfg(target_arch = "aarch64")']
+rustflags = ["--cfg", "aes_armv8"]

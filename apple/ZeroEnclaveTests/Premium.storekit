@@ -1,0 +1,138 @@
+{
+  "identifier" : "4F1C2A7E",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6A0E5B31",
+      "localizations" : [
+        {
+          "description" : "All premium features, one-time purchase.",
+          "displayName" : "Zero Enclave Premium",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "Alle Premium-Funktionen, einmaliger Kauf.",
+          "displayName" : "Zero Enclave Premium",
+          "locale" : "de"
+        }
+      ],
+      "productID" : "com.zeroenclave.app.dev.premium",
+      "referenceName" : "Premium (dev)",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6A0E5B32",
+      "localizations" : [
+        {
+          "description" : "All premium features, one-time purchase.",
+          "displayName" : "Zero Enclave Premium",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.zeroenclave.app.premium",
+      "referenceName" : "Premium",
+      "type" : "NonConsumable"
+    }
+,
+    {
+      "displayPrice" : "24.99",
+      "familyShareable" : false,
+      "internalID" : "6A0E5B33",
+      "localizations" : [
+        {
+          "description" : "Enclave Link without a subscription.",
+          "displayName" : "Enclave Link Lifetime",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.zeroenclave.app.dev.link.lifetime",
+      "referenceName" : "Enclave Link Lifetime (dev)",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "de_AT",
+    "_storefront" : "AUT"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "6A0E5B40",
+      "localizations" : [],
+      "name" : "Enclave Link",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [
+            {
+              "eligibility" : [
+                "expired",
+                "existing",
+                "new"
+              ],
+              "internalID" : "6A0E5B44",
+              "isStackable" : true,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "1 year free",
+              "subscriptionPeriod" : "P1Y"
+            }
+          ],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6A0E5B41",
+          "introductoryOffer" : {
+            "internalID" : "6A0E5B43",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P2W"
+          },
+          "localizations" : [
+            {
+              "description" : "Your vault on all your devices.",
+              "displayName" : "Enclave Link Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.zeroenclave.app.dev.link.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Enclave Link Yearly (dev)",
+          "subscriptionGroupID" : "6A0E5B40",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6A0E5B42",
+          "localizations" : [
+            {
+              "description" : "Your vault on all your devices.",
+              "displayName" : "Enclave Link Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.zeroenclave.app.dev.link.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Enclave Link Monthly (dev)",
+          "subscriptionGroupID" : "6A0E5B40",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : []
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

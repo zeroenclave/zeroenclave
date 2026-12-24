@@ -1,0 +1,65 @@
+{
+  "case": {
+    "ad": "7a65726f656e636c617665207631206c696e6b2d7061636b0100000007233e8a97aa715e9970314ac53596f9a7",
+    "extents": [
+      {
+        "n": 300000,
+        "object": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+        "x": [
+          7,
+          0,
+          300000
+        ]
+      },
+      {
+        "n": 5000,
+        "object": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+        "x": [
+          7,
+          300000,
+          5000
+        ]
+      }
+    ],
+    "hchacha_subkey": "9a564eb5ff8196542d31b09e7a7df2ce0424faf6ee484555b2c38947b0a3cb42",
+    "kind": 1,
+    "nonce": "40914a61079523f0bfabac76f2061f1938854f02379ffd0f",
+    "pack_id": "233e8a97aa715e9970314ac53596f9a7",
+    "pack_key": "a82fbed548a1f97e636d4df663546d49c5ec3b6920d4475750152aaaad2039f8",
+    "plaintext_sha256": "c967f66d39762a39340934c92946e2805b2909f43532057ea3213e624819fbff",
+    "slot": 7,
+    "slot_bytes": {
+      "first64": "40914a61079523f0bfabac76f2061f1938854f02379ffd0f37e68fc1e7794d8c2a75a8547d9a90f3a4ad2526c13df174e643fd3e2f6d27f16e52433ed33dd72c",
+      "last64": "c5ee5406f3ab79eff015700565d2030bd05d4d5d9a64e2f8b1770405acfc8ca0533e875b2683cf7ebd908efc2e98d0792b20bcca04160c238e0f7d048db0b592",
+      "len": 8388608,
+      "sha256": "ec7fcfdff48aec665577a409ee3e1b98c715a2802cd264299996060583890852"
+    }
+  },
+  "comment": "crypto \u00a76.9.3, vault-format \u00a710.3. Random draw order: pack_id (16), nonce (24) from seed.",
+  "lk": "6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b6c6b",
+  "negative": [
+    {
+      "expect": "auth_fail",
+      "kind": 1,
+      "name": "other slot",
+      "pack_id": "233e8a97aa715e9970314ac53596f9a7",
+      "slot": 8
+    },
+    {
+      "expect": "auth_fail",
+      "kind": 2,
+      "name": "read as index pack",
+      "pack_id": "233e8a97aa715e9970314ac53596f9a7",
+      "slot": 7
+    },
+    {
+      "expect": "auth_fail",
+      "kind": 1,
+      "name": "other pack_id",
+      "pack_id": "a410933bab0841a93f25281b8cab094a",
+      "slot": 7
+    }
+  ],
+  "object_rule": "object file bytes = SeededRandom(\"link-object\" || object_id), first n bytes",
+  "seed_utf8": "link-pack-vectors"
+}

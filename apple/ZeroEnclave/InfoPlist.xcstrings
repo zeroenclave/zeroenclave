@@ -1,0 +1,174 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSCameraUsageDescription" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Kamera nimmt Fotos, Videos und Scans direkt in den verschlüsselten Tresor auf und scannt den Kopplungscode deines Enclave Link Servers. Ist das Einbruchsfoto aktiviert, fotografiert sie außerdem nach einem fehlgeschlagenen Entsperrversuch. In der Fotomediathek wird nichts gespeichert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The camera takes photos, videos and document scans directly into your encrypted vault and scans the pairing code of your Enclave Link Server. If you turn it on, it also takes an intruder photo after a failed unlock. Nothing is saved to your photo library."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La cámara guarda fotos, vídeos y documentos escaneados directamente en tu bóveda cifrada y escanea el código de vinculación de tu Enclave Link Server. Si lo activas, también hace una foto tras un intento de desbloqueo fallido. No se guarda nada en tu fototeca."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’appareil photo enregistre photos, vidéos et documents numérisés directement dans ton coffre-fort chiffré et scanne le code d’association de ton Enclave Link Server. Si tu l’actives, il prend aussi une photo après une tentative de déverrouillage échouée. Rien n’est enregistré dans ta photothèque."
+          }
+        }
+      }
+    },
+    "NSFaceIDUsageDescription" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID entsperrt den Tresor ohne Eingabe des Master-Passworts."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID unlocks your vault without typing the master password."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID desbloquea tu bóveda sin que tengas que escribir la contraseña maestra."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Face ID déverrouille ton coffre-fort sans que tu aies à saisir le mot de passe principal."
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enclave Link verbindet sich im lokalen Netzwerk mit dem eigenen Server, um den Tresor zu synchronisieren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enclave Link connects to your own server on the local network to sync the vault."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enclave Link se conecta a tu propio servidor en la red local para sincronizar la bóveda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enclave Link se connecte à ton propre serveur sur le réseau local pour synchroniser le coffre-fort."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Mikrofon zeichnet den Ton für Videos in Zero Enclave auf."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone records sound for videos you take in Zero Enclave."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El micrófono graba el sonido de los vídeos que haces en Zero Enclave."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le micro enregistre le son des vidéos que tu prends dans Zero Enclave."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave saves photos and videos to your photo library only when you choose to export them from the vault."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos und Videos werden nur beim Export aus dem Tresor in der Fotomediathek gesichert."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave solo guarda fotos y vídeos en tu fototeca cuando decides exportarlos desde la bóveda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave enregistre des photos et des vidéos dans ta photothèque uniquement lorsque tu choisis de les exporter depuis le coffre-fort."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave only uses your photo library to delete the originals you chose to remove after importing them into the vault."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave greift nur auf die Fotomediathek zu, um Originale nach dem Import auf Wunsch zu löschen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave solo usa tu fototeca para eliminar los originales que has decidido quitar tras importarlos a la bóveda."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero Enclave utilise ta photothèque uniquement pour supprimer les originaux que tu as choisi de retirer après leur importation dans le coffre-fort."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,41 @@
+// Shared build settings. Machine-specific values go into Local.xcconfig (not committed).
+CURRENT_PROJECT_VERSION = 1
+DEVELOPMENT_TEAM =
+
+// Store builds leave this empty: no announced, unfinished features in the binary.
+// Preview builds set ZE_PREVIEW_CONDITIONS = ZE_PREVIEW in Local.xcconfig.
+ZE_PREVIEW_CONDITIONS =
+
+// One switch for the app flavor: bundle ID, name and dev-only code (ZE_DEV) follow from it
+// together, so a build with the store bundle ID can never contain dev code. Builds are the
+// dev app by default; `make bump-build STORE=1` sets ZE_APP_FLAVOR = store in Local.xcconfig.
+ZE_APP_FLAVOR = dev
+ZE_BUNDLE_SUFFIX_dev = .dev
+ZE_BUNDLE_SUFFIX_store =
+ZE_BUNDLE_SUFFIX = $(ZE_BUNDLE_SUFFIX_$(ZE_APP_FLAVOR))
+ZE_DISPLAY_NAME_dev = Zero Enclave Dev
+ZE_DISPLAY_NAME_store = Zero Enclave
+ZE_DISPLAY_NAME = $(ZE_DISPLAY_NAME_$(ZE_APP_FLAVOR))
+ZE_DEV_CONDITIONS_dev = ZE_DEV
+ZE_DEV_CONDITIONS_store =
+ZE_DEV_CONDITIONS = $(ZE_DEV_CONDITIONS_$(ZE_APP_FLAVOR))
+
+// In-app purchases (ZE_PURCHASES): on in both apps since 2026.12.2. Until the Early Bird cutoff
+// the store app offers the free trial, afterwards the one-time purchase (decided at runtime).
+ZE_PURCHASE_CONDITIONS_dev = ZE_PURCHASES
+ZE_PURCHASE_CONDITIONS_store = ZE_PURCHASES
+ZE_PURCHASE_CONDITIONS = $(ZE_PURCHASE_CONDITIONS_$(ZE_APP_FLAVOR))
+
+// Enclave Link (ZE_LINK) in both flavors; iCloud container `iCloud.<bundle id>`.
+ZE_LINK_CONDITIONS = ZE_LINK
+ZE_ENTITLEMENTS = ZeroEnclave/ZeroEnclave.entitlements
+
+// Saving the master password and recovery key to the password manager (ZE_PASSWORD_SAVING).
+// iOS allows it because https://zeroenclave.com/.well-known/apple-app-site-association lists both
+// apps under `webcredentials`. Leave the value empty if that file ever goes away: the app then no
+// longer offers what iOS would refuse.
+ZE_PASSWORD_SAVING_CONDITIONS = ZE_PASSWORD_SAVING
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) $(ZE_PREVIEW_CONDITIONS) $(ZE_DEV_CONDITIONS) $(ZE_PURCHASE_CONDITIONS) $(ZE_LINK_CONDITIONS) $(ZE_PASSWORD_SAVING_CONDITIONS)
+
+#include? "Local.xcconfig"
